@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+.crm-shell { min-height: 100vh; display: grid; grid-template-columns: 210px 1fr; background: #f5f7fb; }
+.crm-shell aside { background: #102a43; color: white; padding: 24px; }
+.crm-logo { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 10px; background: #38bdf8; color: #102a43; font-weight: 900; }
+.crm-shell nav { margin-top: 42px; }.crm-shell nav span { display: block; border-radius: 8px; background: rgba(255,255,255,.12); padding: 12px; }
+.crm-main { padding: 38px 5%; }.crm-main header { display:flex; justify-content:space-between; align-items:center; }.crm-main header h1 { margin:0; }.crm-main header button { border:1px solid #d4dde7; background:white; border-radius:8px; padding:9px 14px; cursor:pointer; }
+.eyebrow { color:#1769aa; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.contact-form { display:grid; grid-template-columns:1fr 1fr 1fr auto; gap:10px; margin:28px 0; }.contact-form input { border:1px solid #ccd7e3; border-radius:8px; padding:12px; }.contact-form button { border:0; border-radius:8px; background:#1769aa; color:white; padding:12px 18px; font-weight:800; }
+.table-card { background:white; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; }table { width:100%; border-collapse:collapse; }th,td { padding:15px; text-align:left; border-bottom:1px solid #edf2f7; }th { color:#64748b; font-size:12px; text-transform:uppercase; }td small { display:block; color:#64748b; margin-top:4px; }.status { background:#e8f5e9; color:#287a32; border-radius:999px; padding:5px 9px; font-size:12px; }.delete { border:0; color:#b42318; background:transparent; cursor:pointer; }.empty { text-align:center; color:#64748b; padding:30px; }
+@media (max-width:760px) {.crm-shell { grid-template-columns:70px 1fr; }.crm-shell aside { padding:12px; }.crm-logo { width:46px; }.crm-main { padding:24px 16px; }.contact-form { grid-template-columns:1fr; }table { font-size:13px; }th:nth-child(2),td:nth-child(2) { display:none; }}
